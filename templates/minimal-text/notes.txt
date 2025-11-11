@@ -1,0 +1,32 @@
+Minimal Text Template
+
+Description: Clean, text-focused layout with minimal styling. Ideal for transactional emails, legal notices, and formal communications where clarity is paramount.
+
+Use Cases:
+- Order / Booking Confirmation
+- Payment / Invoice Reminder
+- Service Completed / Job Done
+- Regulatory / Administrative Update
+- Reminder & Follow-Up messages
+
+Placeholders:
+- {{company_logo}}: Company logo image URL
+- {{company_name}}: Company name
+- {{headline}}: Main headline
+- {{body_text}}: Primary content text
+- {{additional_info}}: Secondary information or details
+- {{unsubscribe_link}}: Unsubscribe link
+
+Design Notes:
+- Centered, single-column layout
+- Minimal styling to ensure readability
+- Neutral color palette
+- Open Sans typography
+- No images except logo for clean appearance
+
+Adaptation Tips:
+- Keep content concise and scannable
+- Use clear, direct language
+- Ensure high contrast for accessibility
+- Add minimal formatting (bold, italics) for emphasis if needed
+- Test for plain text fallback compatibility

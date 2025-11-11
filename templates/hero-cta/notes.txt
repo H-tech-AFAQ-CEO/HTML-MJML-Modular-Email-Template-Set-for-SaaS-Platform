@@ -1,0 +1,31 @@
+Hero CTA Template
+
+Description: Big image + title + CTA button layout, perfect for promotional campaigns, event invitations, and product launches.
+
+Use Cases:
+- Promotion / Sale Launch
+- New Product or Service Launch
+- Event / Invitation
+- Loyalty / Reward
+
+Placeholders:
+- {{company_logo}}: Company logo image URL
+- {{company_name}}: Company name
+- {{hero_image}}: Large hero image URL
+- {{headline}}: Main headline text
+- {{body_text}}: Supporting body text
+- {{cta_link}}: Call-to-action URL
+- {{cta_label}}: CTA button text
+- {{unsubscribe_link}}: Unsubscribe link
+
+Design Notes:
+- Responsive design with mobile-first approach
+- Neutral color palette with #6366f1 accent
+- Open Sans typography
+- Tested for Gmail, Outlook, Apple Mail compatibility
+
+Adaptation Tips:
+- Replace placeholder images with high-quality, relevant visuals
+- Customize colors to match brand guidelines
+- Adjust text length for optimal mobile display
+- Ensure CTA button stands out with clear, action-oriented text

@@ -1,0 +1,34 @@
+Product/Service Grid Template
+
+Description: 3-column grid layout showcasing products or services with images, descriptions, and CTAs. Ideal for ecommerce showcases, service menus, or feature highlights.
+
+Use Cases:
+- New Product or Service Launch
+- Ecommerce product recommendations
+- Service offerings display
+- Feature comparison
+
+Placeholders:
+- {{company_logo}}: Company logo image URL
+- {{company_name}}: Company name
+- {{headline}}: Section headline
+- {{body_text}}: Introductory text
+- {{product1_image}}, {{product2_image}}, {{product3_image}}: Product image URLs
+- {{product1_name}}, {{product2_name}}, {{product3_name}}: Product names
+- {{product1_description}}, {{product2_description}}, {{product3_description}}: Product descriptions
+- {{product1_price}}, {{product2_price}}, {{product3_price}}: Product prices
+- {{product1_link}}, {{product2_link}}, {{product3_link}}: Product URLs
+- {{product1_cta}}, {{product2_cta}}, {{product3_cta}}: CTA button text
+- {{unsubscribe_link}}: Unsubscribe link
+
+Design Notes:
+- Responsive 3-column grid (stacks on mobile)
+- Neutral color palette with #6366f1 accent for prices
+- Open Sans typography
+- Consistent card heights for visual balance
+
+Adaptation Tips:
+- Adjust number of columns (2 or 4) by modifying mj-group
+- Replace with actual product images and details
+- Customize pricing display format
+- Ensure images are optimized for email (under 100KB each)

@@ -1,0 +1,32 @@
+Text + Visual Split Template
+
+Description: Two-column layout with image on one side and text content on the other. Perfect for announcements, news updates, or storytelling.
+
+Use Cases:
+- Event / Invitation
+- Newsletter / Company Updates
+- Educational / How-to / Tips
+- Corporate / Press Communication
+- Storytelling Block
+
+Placeholders:
+- {{company_logo}}: Company logo image URL
+- {{company_name}}: Company name
+- {{main_image}}: Main content image URL
+- {{headline}}: Section headline
+- {{body_text}}: Main content text
+- {{cta_link}}: Call-to-action URL
+- {{cta_label}}: CTA button text
+- {{unsubscribe_link}}: Unsubscribe link
+
+Design Notes:
+- Responsive two-column layout (stacks on mobile)
+- Image left, text right (can be reversed by swapping columns)
+- Neutral color palette with #6366f1 accent for CTA
+- Open Sans typography with clear hierarchy
+
+Adaptation Tips:
+- Swap column order for image-right layout
+- Adjust image size and aspect ratio as needed
+- Use high-contrast images for better email rendering
+- Keep text concise for mobile readability
